@@ -263,7 +263,66 @@ details .body{padding:0 16px 14px;font-size:.95rem}
 .wrongs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
 .wrongs span{padding:6px 12px;border-radius:99px;font-size:.85rem;font-weight:600}
 .final .q + .q{margin-top:18px}
-@media (max-width:820px){.an-grid,.inc-grid{grid-template-columns:1fr}}
+.orders{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:stretch;margin:22px 0 10px}
+.order{padding:16px;border-radius:12px;background:var(--surface)}
+.order h3{font-size:1.1rem;margin:4px 0 6px}
+.order p{font-size:.9rem;margin:0}
+.order .tagline{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.order.o1{border:2px solid var(--accent)} .order.o1 .tagline{color:var(--accent)}
+.order.o2{border:2px dashed var(--warn)} .order.o2 .tagline{color:var(--warn)}
+.order.o3{border:2px dotted var(--blue)} .order.o3 .tagline{color:var(--blue)}
+.o-arrow{align-self:center;font-size:1.4rem;color:var(--muted)}
+.thinkers{display:flex;flex-direction:column;gap:14px}
+.thinker{display:grid;grid-template-columns:200px 1fr;gap:20px}
+.t-name{font-family:Fraunces,serif;font-size:1.3rem;line-height:1.2}
+.t-work{font-size:.85rem;color:var(--muted);margin-top:4px}
+.t-quote{font-family:Fraunces,serif;font-size:1.08rem;line-height:1.45;margin:0 0 12px;padding-left:14px;border-left:4px solid var(--accent)}
+.seen-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.seen-grid > div{padding:12px 14px;border-radius:10px;font-size:.92rem}
+.seen-grid small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.seen{background:var(--ok-soft)} .seen small{color:var(--ok)}
+.unseen{background:var(--accent-soft);filter:blur(5px);user-select:none;transition:filter .4s}
+.unseen small{color:var(--accent)}
+.unseen.show{filter:none;user-select:auto}
+.matrix{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px;font-size:.88rem;margin-top:8px}
+.matrix .mh{font-weight:600;color:var(--muted);text-align:center;font-size:.8rem;align-self:end}
+.matrix .mh.side{text-align:right;align-self:center;padding-right:4px}
+.matrix .mc{background:var(--surface-2);border-radius:8px;padding:10px;text-align:center}
+.matrix .mc.hot{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.matrix .mc.good{background:var(--ok-soft);color:var(--ok);font-weight:600}
+.qs{display:flex;flex-wrap:wrap;gap:6px}
+.qs span{padding:6px 12px;border-radius:99px;background:var(--blue-soft);color:var(--blue);font-weight:600;font-size:.88rem}
+.qs span.main{background:var(--accent);color:#fff}
+.sim{margin-top:4px}
+.sim-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sim-slogan{font-family:Fraunces,serif;font-size:1.3rem;margin:4px 0 14px}
+.sim-chain{display:flex;align-items:center;gap:6px;margin-bottom:14px}
+.sim-chain span{flex:1;text-align:center;padding:6px;border-radius:8px;font-size:.8rem;font-weight:600;background:var(--surface-2);color:var(--muted)}
+.sim-chain span.on{background:var(--text);color:var(--bg)}
+.sim-chain i{color:var(--muted);font-style:normal}
+.sim-step{border-left:4px solid var(--line);padding:6px 0 6px 14px;margin-bottom:12px}
+.sim-step.s1{border-color:var(--accent)} .sim-step.s2{border-color:var(--warn)} .sim-step.s3{border-color:var(--blue)}
+.sim-step .lbl{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.sim-step p{margin:.2em 0 .3em}
+.sim-step .src{font-size:.78rem;color:var(--muted)}
+.sim-q{font-weight:600;margin:6px 0 0}
+.balance{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.balance > div{border-radius:10px;padding:12px 14px;font-size:.9rem}
+.balance small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.balance ul{margin:0;padding-left:18px}
+.balance .win{background:var(--ok-soft)} .balance .win small{color:var(--ok)}
+.balance .lose{background:var(--accent-soft)} .balance .lose small{color:var(--accent)}
+.sowell3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.sowell3 > div{background:var(--surface-2);border-radius:10px;padding:12px;font-size:.88rem}
+.sowell3 b{display:block;color:var(--blue);margin-bottom:4px}
+.lesson{margin-top:12px;font-size:.93rem;padding:12px 14px;border-radius:10px;background:var(--warn-soft);border-left:4px solid var(--warn)}
+.loop{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 8px}
+.l-node{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.88rem;font-weight:600}
+.l-node.hot{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.l-arr{color:var(--muted);font-size:1.2rem}
+.l-arr.back{color:var(--accent);font-size:1.5rem}
+@media (max-width:820px){.an-grid,.inc-grid,.thinker,.balance,.sowell3{grid-template-columns:1fr}.orders{grid-template-columns:1fr}.o-arrow{transform:rotate(90deg);justify-self:center}}
+@media (max-width:480px){.seen-grid{grid-template-columns:1fr}.matrix{font-size:.8rem}}
 @media (max-width:480px){.sort-row{grid-template-columns:1fr}}
 footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 
@@ -291,13 +350,15 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
 <nav class="top" aria-label="Secciones">
   <div class="wrap">
     <a href="#inicio">Inicio</a>
-    <a href="#evolucion">Evolución</a>
-    <a href="#giro">El giro</a>
-    <a href="#laboratorio">Laboratorio</a>
-    <a href="#espejo">El espejo</a>
-    <a href="#porque">¿Por qué?</a>
-    <a href="#quiz">Ponte a prueba</a>
-    <a href="#protegerte">Protégete</a>
+    <a href="#evolucion">1 · Evolución</a>
+    <a href="#giro">2 · El giro</a>
+    <a href="#laboratorio">3 · Laboratorio</a>
+    <a href="#espejo">4 · El espejo</a>
+    <a href="#porque">5 · ¿Por qué?</a>
+    <a href="#incentivos">6 · Incentivos</a>
+    <a href="#consecuencias">7 · Consecuencias</a>
+    <a href="#protegerte">8 · Protégete</a>
+    <a href="#quiz">9 · Ponte a prueba</a>
   </div>
 </nav>
 
@@ -462,19 +523,122 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
   </div>
 </section>
 
-<!-- ============ QUIZ ============ -->
-<section id="quiz">
+<!-- ============ INCENTIVOS ============ -->
+<section id="incentivos">
   <div class="wrap">
-    <div class="eyebrow">6 · Ponte a prueba</div>
-    <h2>Recuerdo activo</h2>
-    <div class="quiz card" id="quizBox"></div>
+    <div class="eyebrow">6 · Los incentivos</div>
+    <h2>Por qué gana el antagonismo</h2>
+    <p class="lead">Si el antagonismo simplifica y deforma, ¿por qué domina? La respuesta no está en la maldad ni en la estupidez de nadie, sino en los <strong>incentivos</strong>: casi todos los actores obtienen más del conflicto que del matiz. Es la versión general del <a href="#porque">incentivo perverso</a> del apartado 5.</p>
+    <div class="traps">
+      <div class="card trap ev"><div class="n">1</div><h3>Política sin romanticismo</h3><p>La <strong>teoría de la elección pública</strong> aplica a la política la misma premisa que a la economía: políticos, votantes y burócratas no son ángeles ni demonios, sino personas que responden a incentivos como cualquiera.</p><div class="src">Buchanan y Tullock, <em>El cálculo del consenso</em> (1962). Buchanan recibió el Nobel de Economía en 1986.</div></div>
+      <div class="card trap ev"><div class="n">2</div><h3>Equivocarse sale gratis</h3><p>Un voto casi nunca decide unas elecciones, así que informarse a fondo no compensa (<strong>ignorancia racional</strong>) y uno puede permitirse las creencias que más le satisfacen (<strong>irracionalidad racional</strong>). Proteger la identidad del grupo es racional para el individuo, aunque sea dañino para el colectivo.</p><div class="src">Downs (1957) · Caplan, <em>El mito del votante racional</em> (2007) · Kahan</div></div>
+      <div class="card trap ev"><div class="n">3</div><h3>Beneficios concentrados, costes dispersos</h3><p>Un grupo pequeño que gana mucho se organiza y presiona; una mayoría que pierde poco cada uno no se moviliza. El discurso antagonista promete un beneficio visible a un grupo y reparte el coste entre todos, sin nombre. Es la puerta al <a href="#consecuencias">apartado siguiente</a>.</p><div class="src">Mancur Olson, <em>La lógica de la acción colectiva</em> (1965)</div></div>
+    </div>
+    <h3 class="sub">Actor por actor</h3>
+    <p class="muted">Elige un actor y mira qué gana con el antagonismo y qué le cuesta la complejidad:</p>
+    <div class="tabs" role="tablist" id="incTabs"></div>
+    <p class="inc-who" id="incWho"></p>
+    <div class="inc-grid" id="incGrid" role="tabpanel"></div>
+    <div class="concl">
+      <p><strong>Conclusión:</strong> el pensamiento crítico es necesario, pero no suficiente, porque va contra la corriente de los incentivos. Protegerte también consiste en <strong>cambiar tus propios incentivos</strong>: qué premias con tu atención, tu clic, tu voto y tu dinero, y de qué entorno te rodeas (apartado 8).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONSECUENCIAS ============ -->
+<section id="consecuencias">
+  <div class="wrap">
+    <div class="eyebrow">7 · Consecuencias de segundo y tercer orden</div>
+    <h2>¿Y después qué?</h2>
+    <p class="lead">Un discurso simplista solo funciona si se queda en el <strong>primer orden</strong>: un problema, una causa, un culpable, una solución. En cuanto se pregunta qué pasa después, aparecen costes, dilemas y víctimas que nadie había mencionado, y el esquema de buenos y malos deja de sostenerse.</p>
+
+    <div class="orders" aria-label="Los tres órdenes de consecuencias">
+      <div class="order o1"><span class="tagline">1.er orden</span><h3>Lo que se ve</h3><p>El efecto inmediato, visible y atribuible. Es el que cuenta el discurso.</p></div>
+      <div class="o-arrow" aria-hidden="true">→</div>
+      <div class="order o2"><span class="tagline">2.º orden</span><h3>La reacción</h3><p>La gente cambia de conducta ante la nueva situación: compra, vende, se va, se adapta, hace trampas.</p></div>
+      <div class="o-arrow" aria-hidden="true">→</div>
+      <div class="order o3"><span class="tagline">3.er orden</span><h3>El sistema</h3><p>Se reorganizan mercados, instituciones y conflictos. A menudo nace un problema nuevo.</p></div>
+    </div>
+    <p class="muted" style="font-size:.9rem">Cada orden es menos visible, llega más tarde y es más difícil atribuirlo a quien lo causó. Por eso el borde de cada caja se difumina.</p>
+
+    <h3 class="sub">Tres autores que enseñaron a mirar más allá</h3>
+    <div class="thinkers">
+      <div class="card thinker">
+        <div class="t-meta"><div class="t-name">Frédéric Bastiat</div><div class="t-work"><em>Lo que se ve y lo que no se ve</em> · 1850</div></div>
+        <div>
+          <blockquote class="t-quote">"Entre un mal economista y uno bueno solo hay una diferencia: el malo se queda en el efecto visible; el bueno tiene en cuenta tanto el efecto que se ve como los que hay que prever."</blockquote>
+          <p><strong>La parábola de la ventana rota.</strong> Un chico rompe el escaparate de una tienda. Los vecinos se consuelan: "al menos da trabajo al cristalero". ¿Es así?</p>
+          <div class="seen-grid">
+            <div class="seen"><small>Lo que se ve</small>El tendero paga 6 francos al cristalero. El cristalero gana y el dinero "circula".</div>
+            <div class="unseen" id="unseen"><small>Lo que no se ve</small>Esos 6 francos iban a ser unos zapatos. El zapatero no cobra, y la ciudad acaba con una ventana en lugar de con una ventana <em>y</em> unos zapatos. La destrucción no crea riqueza: la desplaza a donde se ve.</div>
+          </div>
+          <button class="btn" id="unseenBtn" aria-expanded="false">Mostrar lo que no se ve</button>
+        </div>
+      </div>
+      <div class="card thinker">
+        <div class="t-meta"><div class="t-name">Henry Hazlitt</div><div class="t-work"><em>La economía en una lección</em> · 1946</div></div>
+        <div>
+          <blockquote class="t-quote">"El arte de la economía consiste en considerar no solo los efectos inmediatos de cualquier acto o política, sino también los más lejanos; en rastrear las consecuencias de esa política no solo para un grupo, sino para todos."</blockquote>
+          <p>Hazlitt convirtió la intuición de Bastiat en un método con dos ejes: el <strong>tiempo</strong> (de lo inmediato a lo lejano) y el <strong>alcance</strong> (de un grupo a todos). El discurso simplista vive en una sola casilla.</p>
+          <div class="matrix" role="table" aria-label="Matriz de Hazlitt">
+            <div></div><div class="mh">Un grupo</div><div class="mh">Todos los grupos</div>
+            <div class="mh side">Corto plazo</div><div class="mc hot">Aquí vive el discurso simplista</div><div class="mc">Quién más gana o pierde hoy</div>
+            <div class="mh side">Largo plazo</div><div class="mc">Cómo acaba ese grupo con los años</div><div class="mc good">Aquí está el análisis completo</div>
+          </div>
+        </div>
+      </div>
+      <div class="card thinker">
+        <div class="t-meta"><div class="t-name">Thomas Sowell</div><div class="t-work"><em>Applied Economics: Thinking Beyond Stage One</em> · 2004</div></div>
+        <div>
+          <blockquote class="t-quote">"No hay soluciones, solo compensaciones."</blockquote>
+          <p>Sowell llama <strong>pensar en la fase uno</strong> a quedarse en el efecto inmediato, y sostiene que la política lo premia: <em>"La primera lección de la economía es la escasez: nunca hay suficiente de nada para satisfacer a todos los que lo quieren. La primera lección de la política es ignorar la primera lección de la economía."</em></p>
+          <p style="margin-bottom:6px">Sus preguntas ante cualquier propuesta:</p>
+          <div class="qs"><span>¿Comparado con qué?</span><span>¿A qué coste?</span><span>¿Con qué pruebas?</span><span class="main">¿Y después qué?</span></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub">Por qué el discurso simplista las ignora</h3>
+    <div class="traps">
+      <div class="card trap nu"><div class="n">1</div><h3>La estructura lo exige</h3><p>Un problema con dilemas no tiene un culpable claro. Admitir que tu medida perjudica a alguien rompe el esquema de buenos y malos del <a href="#porque">apartado 5</a>.</p></div>
+      <div class="card trap nu"><div class="n">2</div><h3>Los incentivos lo premian</h3><p>El beneficio es inmediato, visible y atribuible: el político lo cobra en votos. El coste llega tarde, repartido y sin dueño, así que nadie lo paga políticamente (<a href="#incentivos">apartado 6</a>).</p></div>
+      <div class="card trap nu"><div class="n">3</div><h3>Las víctimas no tienen voz</h3><p>Quien no encuentra piso porque la oferta se redujo no sabe que es víctima de esa medida. No forma parte de ninguna cadena de equivalencias, así que nadie habla por él.</p></div>
+    </div>
+
+    <h3 class="sub" id="ejercicio-consecuencias">Ejercicio: piensa más allá de la fase uno</h3>
+    <p class="muted">Elige una medida. Verás su efecto de primer orden; tú anticipas el segundo y el tercero, y después contrastas con lo que ocurrió. Hay casos de los dos lados y uno con la evidencia en disputa.</p>
+    <div class="tabs" role="tablist" id="simTabs"></div>
+    <div class="card sim" id="sim"></div>
+
+    <h3 class="sub">El círculo vicioso</h3>
+    <p>Las consecuencias no previstas de una medida simplista producen nuevos agravios, que alimentan el siguiente discurso simplista con un nuevo enemigo. Es el mecanismo de <strong>sustitución</strong> del apartado 5: el antagonismo se perpetúa a través de sus propios fracasos.</p>
+    <div class="loop" aria-label="Círculo vicioso">
+      <div class="l-node">Agravio real</div><span class="l-arr">→</span>
+      <div class="l-node">Discurso simplista: un culpable</div><span class="l-arr">→</span>
+      <div class="l-node">Medida de primer orden</div><span class="l-arr">→</span>
+      <div class="l-node">Efectos de 2.º y 3.er orden</div><span class="l-arr">→</span>
+      <div class="l-node hot">Nuevos agravios y nuevo enemigo</div><span class="l-arr back">↺</span>
+    </div>
+    <p class="muted" style="font-size:.88rem">Robert Merton lo estudió ya en 1936 como <em>consecuencias no anticipadas de la acción social</em>.</p>
+
+    <h3 class="sub">El matiz: el segundo orden también se puede usar de forma simplista</h3>
+    <p>Albert Hirschman, en <em>Retóricas de la intransigencia</em> (1991), mostró que la resistencia a casi cualquier reforma repite tres argumentos. A veces son ciertos; a veces son una excusa para no cambiar nada.</p>
+    <div class="traps">
+      <div class="card trap"><div class="n">P</div><h3>Perversidad</h3><p>"La medida producirá justo lo contrario de lo que busca."</p></div>
+      <div class="card trap"><div class="n">F</div><h3>Futilidad</h3><p>"No servirá de nada: las cosas no cambiarán."</p></div>
+      <div class="card trap"><div class="n">R</div><h3>Riesgo</h3><p>"Pondrá en peligro algo valioso que ya habíamos conseguido."</p></div>
+    </div>
+    <div class="concl">
+      <p><strong>Pensar en segundo orden no significa suponer que toda medida sale mal,</strong> sino comparar sus costes con los de la alternativa, y no hacer nada también es una alternativa con consecuencias. La respuesta a la duda no es suponer, sino medir.</p>
+      <p><strong>Tu herramienta:</strong> ante cualquier propuesta, pregunta <em>¿comparado con qué?, ¿a qué coste?, ¿con qué pruebas?, ¿para qué grupos?</em> y, sobre todo, <em>¿y después qué?</em></p>
+    </div>
   </div>
 </section>
 
 <!-- ============ PROTEGERTE ============ -->
 <section id="protegerte">
   <div class="wrap">
-    <div class="eyebrow">7 · Cómo protegerte</div>
+    <div class="eyebrow">8 · Cómo protegerte</div>
     <h2>Pensar sin caer en el esquema</h2>
     <p class="lead" id="pensamiento-critico">¿Basta con pensar de forma crítica y tratar de entender la complejidad? En buena medida, sí: eso aleja de la dicotomía entre buenos y malos. Pero la evidencia añade un matiz importante. Lo que protege no es la <strong>capacidad</strong> de razonar, sino la <strong>disposición</strong> con la que se usa.</p>
 
@@ -497,16 +661,6 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
       <p>Y eso es sano: una democracia sin desacuerdo no es una democracia más racional, sino una que esconde sus conflictos.</p>
     </div>
 
-    <h3 class="sub" id="incentivos">La teoría de incentivos: por qué gana el antagonismo</h3>
-    <p>Si pensar con matices es mejor, ¿por qué domina el antagonismo? La <strong>teoría de la elección pública</strong> (Buchanan y Tullock, 1962) aplica a la política la misma premisa que a la economía: los actores responden a incentivos. Y en política, casi todos los incentivos <strong>premian el antagonismo y penalizan la complejidad</strong>. Es la versión general del <a href="#porque">incentivo perverso</a> del apartado 5.</p>
-    <p class="muted">Elige un actor:</p>
-    <div class="tabs" role="tablist" id="incTabs"></div>
-    <p class="inc-who" id="incWho"></p>
-    <div class="inc-grid" id="incGrid" role="tabpanel"></div>
-    <div class="concl">
-      <p><strong>Conclusión:</strong> el pensamiento crítico es necesario, pero no suficiente, porque va contra la corriente de los incentivos. Protegerte también consiste en <strong>cambiar tus propios incentivos</strong>: qué premias con tu atención, tu clic, tu voto y tu dinero, y de qué entorno te rodeas.</p>
-    </div>
-
     <h3 class="sub">Practica: analiza un mensaje</h3>
     <p class="muted">Elige un mensaje (todos son inventados) y marca las señales que detectes. Después compara tu análisis con el propuesto.</p>
     <div class="tabs" role="tablist" id="anTabs"></div>
@@ -524,7 +678,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
       </div>
     </div>
 
-    <h3 class="sub">Ocho hábitos de defensa</h3>
+    <h3 class="sub">Nueve hábitos de defensa</h3>
     <p class="muted">Cada uno sale de lo que has visto en los apartados anteriores e incluye una pregunta para hacerte.</p>
     <div class="habits" id="habits"></div>
 
@@ -573,6 +727,16 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
       <p class="q">¿Cuándo fue la última vez que cambiaste de opinión sobre algo importante, y qué te hizo cambiar?</p>
       <p class="muted" style="max-width:620px;margin:0 auto">La respuesta dice mucho de qué vías hacia la verdad tienes realmente abiertas.</p>
     </div>
+  </div>
+</section>
+
+<!-- ============ QUIZ ============ -->
+<section id="quiz">
+  <div class="wrap">
+    <div class="eyebrow">9 · Ponte a prueba</div>
+    <h2>Repaso final</h2>
+    <p class="lead">Repasa todo el recorrido, del Manifiesto a las consecuencias de segundo orden.</p>
+    <div class="quiz card" id="quizBox"></div>
   </div>
 </section>
 
@@ -675,7 +839,11 @@ const QUIZ = [
   {q:"«Somos el 99 %» es un ejemplo de…", o:["Significante vacío","Plusvalía","Falsa conciencia"], a:0, e:"Es un nombre deliberadamente vago en el que cada grupo proyecta su propia queja."},
   {q:"¿Qué ocurre si un grupo «llena» el significante vacío con su contenido particular?", o:["La cadena se refuerza","Los demás grupos se sienten fuera y la cadena se rompe","No cambia nada"], a:1, e:"El significante une porque cada grupo proyecta en él lo suyo. Si se precisa, deja fuera a quien no encaja (el debate de la transversalidad en Podemos, 2017)."},
   {q:"Al añadir más ejes a la cadena, el enemigo tiende a volverse…", o:["Más concreto","Más abstracto","Irrelevante"], a:1, e:"Para que quepan todos, el adversario sube de nivel: del patrón a «la casta» y de ahí a «el sistema»."},
-  {q:"¿Es el esquema «nosotros frente a ellos» exclusivo de la izquierda?", o:["Sí, nace con Marx","No: Schmitt lo formuló desde la derecha y el populismo de derechas lo usa igual"], a:1, e:"Es una estructura general de lo político. Lo propio del marxismo es convertirlo en el motor de la historia."}
+  {q:"¿Es el esquema «nosotros frente a ellos» exclusivo de la izquierda?", o:["Sí, nace con Marx","No: Schmitt lo formuló desde la derecha y el populismo de derechas lo usa igual"], a:1, e:"Es una estructura general de lo político. Lo propio del marxismo es convertirlo en el motor de la historia."},
+  {q:"Según Olson, ¿por qué un grupo pequeño suele imponerse a una mayoría?", o:["Porque tiene más razón","Porque gana mucho cada uno y se organiza, mientras la mayoría pierde poco cada uno y no se moviliza","Porque controla los medios"], a:1, e:"Beneficios concentrados, costes dispersos: es la lógica de la acción colectiva (1965)."},
+  {q:"Según Bastiat, ¿qué distingue a un buen economista?", o:["Que tiene en cuenta lo que no se ve, no solo el efecto visible","Que domina las matemáticas","Que predice las crisis"], a:0, e:"La parábola de la ventana rota: el cristalero se ve; los zapatos que no se compraron, no."},
+  {q:"En el caso de las ratas de Hanói (1902), ¿qué falló?", o:["Faltó dinero para las primas","El incentivo premiaba entregar colas, no reducir la plaga","Las ratas eran resistentes al veneno"], a:1, e:"La gente cortaba colas, soltaba ratas vivas e incluso las criaba. Es el llamado «efecto cobra»."},
+  {q:"¿Qué advierte Hirschman sobre el argumento del «efecto perverso»?", o:["Que siempre es cierto","Que nunca es cierto","Que también puede usarse de forma simplista para bloquear cualquier reforma"], a:2, e:"Perversidad, futilidad y riesgo: a veces son ciertos, a veces son retórica. La respuesta es medir, no suponer."}
 ];
 
 const SIGNALS = [
@@ -739,6 +907,7 @@ const HABITS = [
   {t:"Aplica el mismo análisis a tu bando", d:"Es lo que enseña el apartado «El espejo». Si solo detectas el mecanismo en los demás, no lo has entendido.", q:"¿Aceptaría este argumento si lo usara el bando contrario?"},
   {t:"Haz el test de Turing ideológico", d:"Expón la postura contraria hasta que uno de sus defensores la firmara como propia.", q:"¿Puedo defender su postura mejor de lo que la defienden ellos?", src:"Bryan Caplan"},
   {t:"Separa el agravio del culpable", d:"El problema puede ser real y la atribución de culpa falsa, o al revés. Son dos preguntas distintas.", q:"¿Es real el problema? ¿Y es correcta la causa que se señala?"},
+  {t:"Pregunta «¿y después qué?»", d:"Ante cualquier solución que prometa arreglarlo todo, piensa cómo reaccionará la gente y quién paga el coste que no se ve.", q:"¿Comparado con qué? ¿A qué coste? ¿Con qué pruebas? ¿Y después qué?", src:"Bastiat, Hazlitt y Sowell"},
   {t:"Cambia tus propios incentivos", d:"Tu atención, tus clics, tus votos y tus donaciones son las recompensas que alimentan el sistema. Rodéate de gente que valore cambiar de opinión.", q:"¿Estoy premiando con mi clic, mi voto o mi dinero lo que me indigna o lo que me informa?", src:"Teoría de la elección pública"},
   {t:"Mantén tu identidad pequeña", d:"Cuantas menos causas formen parte de quién eres, mejor piensas sobre ellas, porque una crítica deja de sentirse como un ataque personal.", q:"¿Defiendo esta idea porque es cierta o porque es mía?", src:"Paul Graham, «Keep Your Identity Small» (2009)"}
 ];
@@ -945,7 +1114,7 @@ function renderQuiz(){
   const prog = `<div class="q-progress">${QUIZ.map((_,i)=>`<i class="${results[i]===true?"done-ok":results[i]===false?"done-ko":i===qi?"now":""}"></i>`).join("")}</div>`;
   if(qi>=QUIZ.length){
     const ok=results.filter(Boolean).length;
-    box.innerHTML = prog + `<h3>${ok} de ${QUIZ.length} correctas</h3><p>${ok===QUIZ.length?"Dominas el recorrido completo.":ok>=5?"Buen nivel. Repasa las etapas en las que fallaste en la línea del tiempo.":"Vuelve a la línea del tiempo y al laboratorio, y repite el cuestionario."}</p><button class="btn" id="qRestart">Repetir</button>`;
+    box.innerHTML = prog + `<h3>${ok} de ${QUIZ.length} correctas</h3><p>${ok===QUIZ.length?"Dominas el recorrido completo.":ok>=Math.ceil(QUIZ.length*0.6)?"Buen nivel. Repasa los apartados en los que fallaste.":"Vuelve a la línea del tiempo y al laboratorio, y repite el cuestionario."}</p><button class="btn" id="qRestart">Repetir</button>`;
     $("#qRestart").onclick=()=>{qi=0;results=[];renderQuiz();};
     return;
   }
@@ -1042,6 +1211,141 @@ function renderSorter(){
   $("#sorterReset").onclick=()=>{ for(const k in sorterAns) delete sorterAns[k]; renderSorter(); };
 }
 renderSorter();
+
+/* ===================== CONSECUENCIAS ===================== */
+$("#unseenBtn").onclick = ()=>{
+  const u=$("#unseen"), show=!u.classList.contains("show");
+  u.classList.toggle("show",show);
+  $("#unseenBtn").setAttribute("aria-expanded",show);
+  $("#unseenBtn").textContent = show?"Ocultar lo que no se ve":"Mostrar lo que no se ve";
+};
+
+const SCENARIOS = [
+  {tab:"Topar el alquiler", tag:"Propuesta habitual de la izquierda",
+   slogan:"«Si los alquileres son abusivos, prohibamos que suban.»",
+   o1:"Los inquilinos con contrato pagan menos o dejan de sufrir subidas. Es un efecto real e inmediato: se ve.",
+   q2:{q:"¿Qué hacen después los propietarios?", o:[
+     ["Nada: aceptan cobrar menos y todo sigue igual",0,"Es la hipótesis implícita del discurso simplista: suponer que nadie cambia de conducta."],
+     ["Una parte retira sus pisos del alquiler: los vende, los reforma o los dedica a otros usos",1,""],
+     ["Construyen más viviendas para alquilar",0,"Al revés: si la rentabilidad baja, también baja el incentivo para construir para alquilar."]]},
+   o2:"En San Francisco, los propietarios afectados por la extensión del control de alquileres (1994) redujeron en torno a un 15 % su oferta de alquiler, vendiendo o convirtiendo pisos.",
+   s2:"Diamond, McQuade y Qian, <em>American Economic Review</em> (2019)",
+   q3:{q:"¿Qué le ocurre a quien busca piso por primera vez?", o:[
+     ["Lo encuentra más fácilmente",0,"Con menos pisos en el mercado, es más difícil, no más fácil."],
+     ["Paga más: con menos oferta, sube el alquiler del resto de la ciudad",1,""],
+     ["No le afecta",0,"Le afecta precisamente porque no tiene un contrato protegido."]]},
+   o3:"El alquiler del conjunto de la ciudad subió en torno a un 5 %. Ganan quienes ya tenían contrato; pierden los jóvenes y los recién llegados. El conflicto se desplaza (ahora es generacional) y aparece un nuevo culpable: «los caseros».",
+   s3:"Diamond, McQuade y Qian (2019)",
+   win:["Inquilinos con contrato vigente"], lose:["Quienes buscan piso: jóvenes y recién llegados","Pequeños propietarios"],
+   sw:["Con aumentar la oferta (construir, liberar suelo) o con ayudas directas al inquilino.","Menos oferta y alquileres más altos para quien no tiene contrato.","Sólidas para San Francisco. El efecto exacto depende del diseño y del mercado, y se sigue debatiendo."]},
+  {tab:"Aranceles al acero", tag:"Propuesta habitual de la derecha populista",
+   slogan:"«Protejamos a nuestros trabajadores del acero extranjero.»",
+   o1:"Las acerías nacionales pueden vender más caro y recuperan algo de empleo. EE. UU. aplicó un arancel del 25 % al acero en 2018.",
+   q2:{q:"¿Qué ocurre con las empresas que usan acero (coches, maquinaria, electrodomésticos)?", o:[
+     ["Se benefician porque compran acero nacional",0,"Compran acero nacional, sí, pero más caro: el arancel sube el precio de todo el acero del mercado."],
+     ["Nada: el arancel lo pagan los extranjeros",0,"Los estudios muestran que el coste recayó casi por completo en los compradores nacionales."],
+     ["Pagan más por su materia prima y pierden competitividad",1,""]]},
+   o2:"Hay muchos más empleos en las industrias que usan acero que en las que lo producen. El empleo ganado en las acerías fue menor que el perdido por el encarecimiento de los insumos.",
+   s2:"Flaaen y Pierce, Reserva Federal (2019) · Amiti, Redding y Weinstein (2019)",
+   q3:{q:"¿Cómo responden los demás países?", o:[
+     ["Bajan el precio de su acero",0,"La respuesta habitual no es ceder, sino devolver el golpe."],
+     ["Imponen aranceles de represalia a productos nacionales, como los agrícolas",1,""],
+     ["No hacen nada",0,"En 2018 respondieron China, la UE, Canadá y México, entre otros."]]},
+   o3:"China gravó la soja y otros productos agrícolas. El Gobierno destinó unos 28.000 millones de dólares en ayudas a los agricultores (2018–2019) para compensarlo: una medida para proteger empleo acabó necesitando subsidios pagados por todos.",
+   s3:"Departamento de Agricultura de EE. UU.",
+   win:["Productores nacionales de acero"], lose:["Industrias que usan acero y sus trabajadores","Agricultores, por las represalias","Contribuyentes y consumidores"],
+   sw:["Con ayudas a la reconversión de las zonas afectadas o con acuerdos comerciales.","Precios más altos, empleo perdido en otros sectores y subsidios.","Abundantes y bastante coincidentes para los aranceles de 2018."]},
+  {tab:"Ley seca", tag:"Cruzada moral · EE. UU., 1920–1933",
+   slogan:"«El alcohol destruye familias: prohibámoslo.»",
+   o1:"El consumo de alcohol cae con fuerza en los primeros años.",
+   q2:{q:"La demanda no desaparece del todo. ¿Quién la atiende ahora?", o:[
+     ["Nadie: la gente deja de beber",0,"El consumo bajó, pero no desapareció, y empezó a recuperarse con los años."],
+     ["El contrabando y el crimen organizado",1,""],
+     ["El Estado, con licencias especiales",0,"Las excepciones (uso médico o religioso) fueron marginales y acabaron alimentando el fraude."]]},
+   o2:"El negocio pasó a manos de las mafias (Al Capone es el ejemplo más famoso), que lo sostuvieron con violencia y sobornos a policías, jueces y políticos.",
+   s2:"Miron y Zwiebel (1991)",
+   q3:{q:"¿Qué ocurre con el tipo de alcohol que se vende?", o:[
+     ["Se vuelve más suave",0,"Ocurrió lo contrario."],
+     ["Se vuelve más fuerte: compensa más pasar de contrabando licor concentrado que cerveza",1,""],
+     ["No cambia",0,"El riesgo de transportarlo cambió los incentivos sobre qué producto convenía vender."]]},
+   o3:"Es la «ley de hierro de la prohibición»: cuanto más se persigue una sustancia, más concentrada se vuelve. El alcohol adulterado causó envenenamientos, y la corrupción minó la confianza en las instituciones. La ley se derogó en 1933.",
+   s3:"Richard Cowan (1986)",
+   win:["Contrabandistas y crimen organizado"], lose:["Consumidores, con alcohol más peligroso","Instituciones, por la corrupción","Hacienda, que dejó de recaudar"],
+   sw:["Con regular, gravar y prevenir.","Crimen, corrupción y alcohol más peligroso.","Históricas y extensas. Se sigue usando como referencia en el debate sobre las drogas."]},
+  {tab:"Ratas de Hanói", tag:"Gestión técnica · Indochina francesa, 1902",
+   slogan:"«Pagaremos por cada rata muerta y acabaremos con la plaga.»",
+   o1:"Se paga una prima por cada cola de rata entregada. Llegan miles de colas: parece un éxito.",
+   q2:{q:"¿Qué hacen algunos cazadores?", o:[
+     ["Cazan todavía más ratas",0,"Eso es lo que se esperaba, pero había una forma más rentable de cobrar."],
+     ["Cortan la cola y sueltan la rata viva para que siga reproduciéndose",1,""],
+     ["Abandonan porque no les compensa",0,"Al contrario: la prima resultó muy rentable."]]},
+   o2:"Empezaron a verse ratas sin cola por la ciudad. Para el cazador, una rata viva era una fuente de colas futuras.",
+   s2:"Michael Vann, <em>French Colonial History</em> (2003)",
+   q3:{q:"¿Qué pasó después?", o:[
+     ["La plaga desapareció",0,"No: el incentivo la alimentaba."],
+     ["Hubo quien empezó a criar ratas para cobrar, y la plaga siguió",1,""],
+     ["Se cambió a otra especie",0,"No fue eso."]]},
+   o3:"Se descubrieron granjas de ratas en las afueras. El programa se canceló y en 1903 llegó la peste bubónica. Es el llamado «efecto cobra»: el incentivo premia lo que se mide, no el objetivo. La versión de las cobras en la India británica es probablemente apócrifa; la de Hanói está documentada.",
+   s3:"Michael Vann (2003)",
+   win:["Quien cobraba las primas"], lose:["La ciudad: más ratas y, después, peste","La administración, que pagó por empeorar el problema"],
+   sw:["Con mejorar el saneamiento y el alcantarillado, donde vivían las ratas.","Dinero público que alimentó la plaga.","Documentado en los archivos coloniales franceses."]},
+  {tab:"Salario mínimo", tag:"Evidencia en disputa · dos eslóganes simplistas",
+   slogan:"«Subámoslo y se acabarán los trabajadores pobres» frente a «Subirlo destruye empleo».",
+   o1:"Los trabajadores que conservan su empleo cobran más.",
+   q2:{q:"¿Qué pasa con el empleo?", o:[
+     ["Se destruye mucho empleo, siempre",0,"Es el eslogan simplista contrario. La evidencia no lo respalda de forma general."],
+     ["Depende de la magnitud de la subida y del mercado: con subidas moderadas, el efecto suele ser pequeño",1,""],
+     ["No cambia nada, suba lo que suba",0,"Tampoco: cuanto más se acerca el mínimo al salario medio, más crece el riesgo."]]},
+   o2:"Card y Krueger (1994) no encontraron pérdida de empleo tras una subida en Nueva Jersey; otros estudios sí la encuentran en algunos colectivos. Card recibió el Nobel en 2021 en parte por este trabajo. En España, la subida del 22 % de 2019 generó estimaciones dispares.",
+   s2:"Card y Krueger (1994) · Cengiz et al. (2019)",
+   q3:{q:"Además del despido, ¿qué otros ajustes pueden aparecer?", o:[
+     ["Ninguno",0,"Las empresas tienen más vías de ajuste que contratar o despedir."],
+     ["Menos horas, más automatización, precios algo más altos o menos beneficios, según el sector",1,""],
+     ["Desaparecen todos los empleos de salario bajo",0,"Es una exageración sin respaldo empírico."]]},
+   o3:"El efecto final se reparte entre horas, precios, beneficios y productividad. Por eso su magnitud es una cuestión empírica, no ideológica.",
+   s3:"",
+   win:["Trabajadores que conservan su empleo"], lose:["Según la magnitud, algunos trabajadores poco cualificados","A veces, consumidores o empresas pequeñas"],
+   sw:["Con complementos salariales públicos o rebajas fiscales a los salarios bajos.","Pequeño en subidas moderadas; mayor cuanto más se acerca al salario medio.","Abundantes pero dispares: es uno de los debates más estudiados de la economía."],
+   lesson:"Este caso muestra el matiz de Hirschman: el argumento del segundo orden también se puede usar de forma simplista. Ante la duda, no hay que suponer, sino medir."}
+];
+let simIdx=0, simPick={};
+const simTabs=$("#simTabs");
+SCENARIOS.forEach((sc,i)=>{
+  const b=h("button",{role:"tab","aria-selected":i===0},sc.tab);
+  b.onclick=()=>{simIdx=i; simPick={}; renderSim();};
+  simTabs.appendChild(b);
+});
+function qBlock(key, qd){
+  const pick=simPick[key];
+  const opts=qd.o.map((o,i)=>{
+    let c=""; if(pick!==undefined){ if(o[1]) c="ok"; else if(i===pick) c="ko"; }
+    return `<button data-k="${key}" data-i="${i}" class="${c}" ${pick!==undefined?"disabled":""}>${o[0]}</button>`;
+  }).join("");
+  let fb="";
+  if(pick!==undefined){ const o=qd.o[pick]; fb=`<div class="feedback"><b>${o[1]?"Bien visto.":"No exactamente."}</b> ${o[1]?"Es lo que ocurrió:":o[2]}</div>`; }
+  return `<p class="sim-q">${qd.q}</p><div class="opts">${opts}</div>${fb}`;
+}
+function renderSim(){
+  const sc=SCENARIOS[simIdx];
+  simTabs.querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-selected",j===simIdx));
+  const st = simPick.q3!==undefined?3:simPick.q2!==undefined?2:1;
+  let html=`<div class="sim-head"><span class="pill" style="background:var(--surface-2)">${sc.tag}</span></div>
+    <p class="sim-slogan">${sc.slogan}</p>
+    <div class="sim-chain"><span class="on">1.er orden</span><i>→</i><span class="${st>=2?"on":""}">2.º orden</span><i>→</i><span class="${st>=3?"on":""}">3.er orden</span></div>
+    <div class="sim-step s1"><div class="lbl">1.er orden · lo que se ve</div><p>${sc.o1}</p></div>
+    <div class="sim-step s2"><div class="lbl">2.º orden · ¿y después qué?</div>${qBlock("q2",sc.q2)}${st>=2?`<p>${sc.o2}</p>${sc.s2?`<div class="src">${sc.s2}</div>`:""}`:""}</div>`;
+  if(st>=2) html+=`<div class="sim-step s3"><div class="lbl">3.er orden · ¿y después?</div>${qBlock("q3",sc.q3)}${st>=3?`<p>${sc.o3}</p>${sc.s3?`<div class="src">${sc.s3}</div>`:""}`:""}</div>`;
+  if(st>=3){
+    html+=`<div class="balance"><div class="win"><small>Quién gana (se ve)</small><ul>${sc.win.map(x=>`<li>${x}</li>`).join("")}</ul></div><div class="lose"><small>Quién pierde (no se ve)</small><ul>${sc.lose.map(x=>`<li>${x}</li>`).join("")}</ul></div></div>
+      <div class="sowell3"><div><b>¿Comparado con qué?</b>${sc.sw[0]}</div><div><b>¿A qué coste?</b>${sc.sw[1]}</div><div><b>¿Con qué pruebas?</b>${sc.sw[2]}</div></div>
+      ${sc.lesson?`<div class="lesson">${sc.lesson}</div>`:""}
+      <div style="margin-top:12px"><button class="btn" id="simReset">Repetir este caso</button></div>`;
+  }
+  $("#sim").innerHTML=html;
+  $("#sim").querySelectorAll(".opts button").forEach(b=>b.onclick=()=>{ simPick[b.dataset.k]=+b.dataset.i; renderSim(); });
+  const r=$("#simReset"); if(r) r.onclick=()=>{simPick={}; renderSim();};
+}
+renderSim();
 
 $("#habits").innerHTML = HABITS.map((x,i)=>`<div class="card habit"><h3>${i+1}. ${x.t}</h3><p>${x.d}</p><div class="ask">${x.q}</div>${x.src?`<div class="src">${x.src}</div>`:""}</div>`).join("");
 </script>

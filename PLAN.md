@@ -11,14 +11,18 @@ Un cuadro interactivo en HTML que resuma, de forma didáctica y visual, cómo la
 
 | # | Sección | Qué enseña | Interacción |
 |---|---------|------------|-------------|
-| 1 | **Portada** | La pregunta central y la tesis en una frase | Ninguna |
-| 2 | **Línea del tiempo** | Seis etapas: Marx, crisis de 1914-1923, Gramsci, Escuela de Frankfurt, Laclau y Mouffe, interseccionalidad | Clic en cada etapa: binomio, eje, tesis, ejemplo y qué provocó el siguiente salto |
-| 3 | **El giro clave** | De "la economía produce conciencia" a "la cultura construye identidad" | Conmutador Marx ⇄ Gramsci sobre un mismo diagrama |
-| 4 | **Laboratorio de la cadena de equivalencias** | Cómo demandas heterogéneas se unen contra un enemigo común, por qué el enemigo se vuelve más abstracto al añadir grupos y dónde aparecen las tensiones | El usuario activa grupos y ve cambiar en tiempo real el nombre común, el enemigo, la amplitud, la coherencia y los conflictos internos |
-| 5 | **El espejo** | El mismo esquema en otros movimientos (populismo de derechas, nacionalismo) | Pestañas comparativas |
-| 6 | **¿Por qué siempre un contrario?** | La identidad negativa como motivación estructural, con críticas y defensas (agonismo de Mouffe) | Tarjetas desplegables |
-| 7 | **Ponte a prueba** | Repaso con preguntas de recuerdo activo | Cuestionario con corrección y explicación |
-| 8 | **Cómo protegerte** | La reflexión "¿basta con pensar de forma crítica?" (dato de Kahan, evidencia y tres matices), la teoría de incentivos por actor, ocho hábitos de defensa y un cierre sobre el camino hacia la verdad (cinco pasos) con dos preguntas finales | Selector de actores (incentivos), analizador de mensajes y clasificador de frases (hecho, causa o valor) |
+| – | **Portada** | La pregunta central y la tesis en una frase | Ninguna |
+| 1 | **Evolución** | Seis etapas: Marx, crisis de 1914-1923, Gramsci, Escuela de Frankfurt, Laclau y Mouffe, interseccionalidad | Clic en cada etapa: binomio, eje, tesis, ejemplo y qué provocó el siguiente salto |
+| 2 | **El giro clave** | De "la economía produce conciencia" a "el discurso construye identidad" | Conmutador Marx / Gramsci / Laclau sobre un mismo diagrama |
+| 3 | **Laboratorio** | La cadena de equivalencias: demandas heterogéneas contra un enemigo común, que se vuelve más abstracto al añadir grupos | Activar grupos y ver cambiar el nombre común, el enemigo, los medidores y las tensiones |
+| 4 | **El espejo** | El mismo esquema en otros movimientos y el concepto de significante vacío | Pestañas comparativas y selector de significantes |
+| 5 | **¿Por qué siempre un contrario?** | La identidad negativa como motivación estructural, con críticas y defensas (agonismo de Mouffe) | Tarjetas desplegables |
+| 6 | **Los incentivos** | Por qué gana el antagonismo: elección pública, ignorancia e irracionalidad racional, beneficios concentrados y costes dispersos | Selector de actores |
+| 7 | **Consecuencias de segundo y tercer orden** | Bastiat, Hazlitt y Sowell; por qué el discurso simplista las ignora; el círculo vicioso; el matiz de Hirschman | Ventana rota, ejercicio "¿y después qué?" con cinco casos |
+| 8 | **Cómo protegerte** | Pensamiento crítico (evidencia y matices), nueve hábitos de defensa y un cierre sobre el camino hacia la verdad | Analizador de mensajes y clasificador de frases (hecho, causa o valor) |
+| 9 | **Ponte a prueba** | Repaso final de todo el recorrido | Cuestionario con corrección y explicación |
+
+**Lógica del orden:** primero el mecanismo (1-4), después por qué se necesita un enemigo (5), por qué ese esquema se impone (6) y qué provoca (7). Al final, cómo defenderse (8) y el repaso (9).
 
 ## Decisiones técnicas
 
