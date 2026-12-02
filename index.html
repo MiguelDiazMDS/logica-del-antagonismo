@@ -455,18 +455,11 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
   <div class="wrap">
     <div class="eyebrow">7 · Cómo protegerte</div>
     <h2>Pensar sin caer en el esquema</h2>
-    <p class="lead">La respuesta intuitiva sería oponer el pensamiento crítico y racional a la manipulación antagonista. Va bien encaminada, pero tiene tres trampas que conviene conocer antes de nada.</p>
+    <p class="lead" id="pensamiento-critico">¿Basta con pensar de forma crítica y tratar de entender la complejidad? En buena medida, sí: eso aleja de la dicotomía entre buenos y malos. Pero la evidencia añade un matiz importante. Lo que protege no es la <strong>capacidad</strong> de razonar, sino la <strong>disposición</strong> con la que se usa.</p>
 
-    <div class="traps">
-      <div class="card trap"><div class="n">1</div><h3>Crear otro binomio</h3><p>"Racionales frente a manipulados" vuelve a dividir el mundo en dos frentes, con nosotros en el lado bueno. Quien se cree inmune a la manipulación suele estar más expuesto a ella.</p></div>
-      <div class="card trap"><div class="n">2</div><h3>Ver manipulación en todo antagonismo</h3><p>Los agravios pueden ser reales, y organizarse contra alguien a veces es legítimo: el sufragio femenino o los derechos civiles se lograron así. El problema es convertir al adversario en un mal moral y hacer depender la identidad de él.</p></div>
-      <div class="card trap"><div class="n">3</div><h3>Creer que toda simplificación manipula</h3><p>Todo pensamiento simplifica: un mapa no es el territorio, pero sin mapa no te mueves. Una simplificación honesta reconoce sus límites y se puede revisar. Una manipuladora busca una sola causa, señala un culpable y no admite matices.</p></div>
-    </div>
     <div class="kahan"><strong>Un dato incómodo.</strong> Los estudios de Dan Kahan sobre la <em>cognición protectora de la identidad</em> muestran que, en temas cargados de identidad, quienes tienen más formación y más capacidad de razonar a menudo están <strong>más</strong> polarizados, no menos: usan esa capacidad para defender a su grupo. La defensa depende menos de ser listo y más de tener ciertos hábitos y una identidad menos rígida. Además, los hechos no resuelven por sí solos los conflictos de valores.</div>
 
-    <h3 class="sub" id="pensamiento-critico">¿Basta con pensar de forma crítica?</h3>
-    <p>En buena medida, sí: intentar entender la complejidad aleja de la dicotomía entre buenos y malos. Pero la evidencia añade un matiz importante. Lo que protege no es la <strong>capacidad</strong> de razonar, sino la <strong>disposición</strong> con la que se usa.</p>
-    <div class="group-label" style="color:var(--blue)">Lo que respalda la idea</div>
+    <div class="group-label" style="color:var(--blue);margin-top:24px">Lo que respalda la idea</div>
     <div class="traps">
       <div class="card trap ev"><div class="n">1</div><h3>La curiosidad protege; la inteligencia no tanto</h3><p>El mismo Kahan encontró que la <em>curiosidad científica</em>, el gusto por descubrir cosas que sorprenden, sí reduce la polarización. Saber más te sirve para defender tu postura; querer entender te lleva a revisarla.</p><div class="src">Kahan et al., 2017</div></div>
       <div class="card trap ev"><div class="n">2</div><h3>Explicar el mecanismo modera las opiniones</h3><p>Al pedir a la gente que explicara <em>paso a paso</em> cómo funcionaría una política, descubrían que la entendían peor de lo que creían y moderaban sus posturas. Es la "ilusión de profundidad explicativa". Las réplicas posteriores confirman la primera parte con más solidez que la segunda.</p><div class="src">Fernbach et al., 2013</div></div>
@@ -474,7 +467,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
     </div>
     <div class="group-label" style="color:var(--accent)">Tres matices</div>
     <div class="traps">
-      <div class="card trap nu"><div class="n">1</div><h3>La complejidad puede volverse identidad</h3><p>"Los que entendemos los matices" frente a "los simplistas" es otra vez un nosotros contra ellos, ahora con superioridad intelectual. Es la primera trampa con otro disfraz.</p></div>
+      <div class="card trap nu"><div class="n">1</div><h3>La complejidad puede volverse identidad</h3><p>"Los que entendemos los matices" frente a "los simplistas" es otra vez un nosotros contra ellos, ahora con superioridad intelectual. Es el mismo esquema que intentas evitar, con otro disfraz.</p></div>
       <div class="card trap nu"><div class="n">2</div><h3>Complejo no significa que todo valga igual</h3><p>Algunas cuestiones tienen respuestas mejor respaldadas que otras, y algunos actos merecen un juicio moral claro. Si la complejidad te impide concluir nada, se ha convertido en equidistancia o en una excusa para no posicionarte.</p></div>
       <div class="card trap nu"><div class="n">3</div><h3>Desaparecen los "malos", no el conflicto</h3><p>Entender al otro no hace que sus intereses dejen de chocar con los tuyos: el inquilino y el casero no dejan de tener intereses opuestos porque se entiendan. El objetivo realista es pasar del <em>enemigo</em> al <em>adversario</em> (el agonismo de Mouffe).</p></div>
     </div>
@@ -936,7 +929,7 @@ function renderAn(){
     const hits = m.flags.filter(f=>anSel.has(f)).length;
     const extra = [...anSel].filter(f=>!m.flags.includes(f)).length;
     const head = m.flags.length===0
-      ? (extra===0?"<b>Exacto:</b> no hay señales.":`<b>Has marcado ${extra} señal${extra>1?"es":""} que no aparece${extra>1?"n":""}.</b> Cuidado con ver el esquema en todas partes (trampa 2).`)
+      ? (extra===0?"<b>Exacto:</b> no hay señales.":`<b>Has marcado ${extra} señal${extra>1?"es":""} que no aparece${extra>1?"n":""}.</b> Cuidado con ver el esquema en todas partes: no todo mensaje político es manipulación.`)
       : `<b>${hits} de ${m.flags.length} señales detectadas${extra?`, y ${extra} de más`:""}.</b>`;
     $("#anResult").innerHTML = head+" "+m.note;
   } else {
