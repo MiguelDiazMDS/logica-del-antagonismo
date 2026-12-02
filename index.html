@@ -228,7 +228,22 @@ details .body{padding:0 16px 14px;font-size:.95rem}
 .habit .src{font-size:.78rem;color:var(--muted);margin-top:8px}
 .final{margin-top:32px;text-align:center;padding:32px 20px}
 .final .q{font-family:Fraunces,serif;font-size:clamp(1.25rem,3vw,1.6rem);max-width:720px;margin:8px auto 10px}
-@media (max-width:820px){.an-grid{grid-template-columns:1fr}}
+.trap.ev{border-top-color:var(--blue)} .trap.ev .n{color:var(--blue)}
+.trap.nu{border-top-color:var(--accent)} .trap.nu .n{color:var(--accent)}
+.trap .src{font-size:.78rem;color:var(--muted);margin-top:8px}
+.group-label{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin:18px 0 0}
+.concl{margin-top:16px;background:var(--ok-soft);border-left:4px solid var(--ok);padding:16px 18px;border-radius:0 12px 12px 0}
+.concl p{margin:0}
+.concl p + p{margin-top:.6em}
+.inc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.inc-cell{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:.93rem}
+.inc-cell small{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:4px;font-weight:600}
+.inc-cell.gain{border-top:4px solid var(--accent)}
+.inc-cell.cost{border-top:4px solid var(--warn)}
+.inc-cell.evid{border-top:4px solid var(--blue)}
+.inc-cell.lever{border-top:4px solid var(--ok)}
+.inc-who{font-family:Fraunces,serif;font-size:1.2rem;margin:0 0 10px}
+@media (max-width:820px){.an-grid,.inc-grid{grid-template-columns:1fr}}
 footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 
 @media (max-width:820px){
@@ -449,6 +464,35 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
     </div>
     <div class="kahan"><strong>Un dato incómodo.</strong> Los estudios de Dan Kahan sobre la <em>cognición protectora de la identidad</em> muestran que, en temas cargados de identidad, quienes tienen más formación y más capacidad de razonar a menudo están <strong>más</strong> polarizados, no menos: usan esa capacidad para defender a su grupo. La defensa depende menos de ser listo y más de tener ciertos hábitos y una identidad menos rígida. Además, los hechos no resuelven por sí solos los conflictos de valores.</div>
 
+    <h3 class="sub" id="pensamiento-critico">¿Basta con pensar de forma crítica?</h3>
+    <p>En buena medida, sí: intentar entender la complejidad aleja de la dicotomía entre buenos y malos. Pero la evidencia añade un matiz importante. Lo que protege no es la <strong>capacidad</strong> de razonar, sino la <strong>disposición</strong> con la que se usa.</p>
+    <div class="group-label" style="color:var(--blue)">Lo que respalda la idea</div>
+    <div class="traps">
+      <div class="card trap ev"><div class="n">1</div><h3>La curiosidad protege; la inteligencia no tanto</h3><p>El mismo Kahan encontró que la <em>curiosidad científica</em>, el gusto por descubrir cosas que sorprenden, sí reduce la polarización. Saber más te sirve para defender tu postura; querer entender te lleva a revisarla.</p><div class="src">Kahan et al., 2017</div></div>
+      <div class="card trap ev"><div class="n">2</div><h3>Explicar el mecanismo modera las opiniones</h3><p>Al pedir a la gente que explicara <em>paso a paso</em> cómo funcionaría una política, descubrían que la entendían peor de lo que creían y moderaban sus posturas. Es la "ilusión de profundidad explicativa". Las réplicas posteriores confirman la primera parte con más solidez que la segunda.</p><div class="src">Fernbach et al., 2013</div></div>
+      <div class="card trap ev"><div class="n">3</div><h3>Los extremos piensan con menos matices</h3><p>Los discursos de ambos extremos tienden a tener menos <em>complejidad integradora</em>, es decir, menos capacidad de reconocer varias perspectivas y de relacionarlas entre sí.</p><div class="src">Tetlock, 1984</div></div>
+    </div>
+    <div class="group-label" style="color:var(--accent)">Tres matices</div>
+    <div class="traps">
+      <div class="card trap nu"><div class="n">1</div><h3>La complejidad puede volverse identidad</h3><p>"Los que entendemos los matices" frente a "los simplistas" es otra vez un nosotros contra ellos, ahora con superioridad intelectual. Es la primera trampa con otro disfraz.</p></div>
+      <div class="card trap nu"><div class="n">2</div><h3>Complejo no significa que todo valga igual</h3><p>Algunas cuestiones tienen respuestas mejor respaldadas que otras, y algunos actos merecen un juicio moral claro. Si la complejidad te impide concluir nada, se ha convertido en equidistancia o en una excusa para no posicionarte.</p></div>
+      <div class="card trap nu"><div class="n">3</div><h3>Desaparecen los "malos", no el conflicto</h3><p>Entender al otro no hace que sus intereses dejen de chocar con los tuyos: el inquilino y el casero no dejan de tener intereses opuestos porque se entiendan. El objetivo realista es pasar del <em>enemigo</em> al <em>adversario</em> (el agonismo de Mouffe).</p></div>
+    </div>
+    <div class="concl">
+      <p><strong>La versión precisa:</strong> pensar de forma crítica, con curiosidad genuina, incluida la curiosidad por estar equivocado, te aleja de la dicotomía entre buenos y malos, aunque no del desacuerdo.</p>
+      <p>Y eso es sano: una democracia sin desacuerdo no es una democracia más racional, sino una que esconde sus conflictos.</p>
+    </div>
+
+    <h3 class="sub" id="incentivos">La teoría de incentivos: por qué gana el antagonismo</h3>
+    <p>Si pensar con matices es mejor, ¿por qué domina el antagonismo? La <strong>teoría de la elección pública</strong> (Buchanan y Tullock, 1962) aplica a la política la misma premisa que a la economía: los actores responden a incentivos. Y en política, casi todos los incentivos <strong>premian el antagonismo y penalizan la complejidad</strong>. Es la versión general del <a href="#porque">incentivo perverso</a> del apartado 5.</p>
+    <p class="muted">Elige un actor:</p>
+    <div class="tabs" role="tablist" id="incTabs"></div>
+    <p class="inc-who" id="incWho"></p>
+    <div class="inc-grid" id="incGrid" role="tabpanel"></div>
+    <div class="concl">
+      <p><strong>Conclusión:</strong> el pensamiento crítico es necesario, pero no suficiente, porque va contra la corriente de los incentivos. Protegerte también consiste en <strong>cambiar tus propios incentivos</strong>: qué premias con tu atención, tu clic, tu voto y tu dinero, y de qué entorno te rodeas.</p>
+    </div>
+
     <h3 class="sub">Practica: analiza un mensaje</h3>
     <p class="muted">Elige un mensaje (todos son inventados) y marca las señales que detectes. Después compara tu análisis con el propuesto.</p>
     <div class="tabs" role="tablist" id="anTabs"></div>
@@ -466,7 +510,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
       </div>
     </div>
 
-    <h3 class="sub">Siete hábitos de defensa</h3>
+    <h3 class="sub">Ocho hábitos de defensa</h3>
     <p class="muted">Cada uno sale de lo que has visto en los apartados anteriores e incluye una pregunta para hacerte.</p>
     <div class="habits" id="habits"></div>
 
@@ -607,6 +651,33 @@ const MESSAGES = [
    flags:["s1","s4","s7"],
    note:"No hay enemigo abstracto ni significante vacío, pero convierte un desacuerdo legislativo en una cuestión moral: quien discrepa no se equivoca, es malo. Aparece en todos los bandos y es más difícil de detectar porque suena razonable."}
 ];
+const ACTORS = [
+  {k:"Ciudadano", who:"El ciudadano",
+   gain:"Pertenencia, seguridad y superioridad moral. Además, equivocarse en política le cuesta casi nada, porque su voto rara vez decide el resultado.",
+   cost:"Tiempo y esfuerzo para informarse, y sobre todo la sanción social de su grupo si discrepa.",
+   evid:"<b>Ignorancia racional</b> (Downs, 1957) e <b>irracionalidad racional</b> (Caplan, 2007): si equivocarse sale gratis, se eligen las creencias que más satisfacen. Para Kahan, proteger la identidad es racional <em>a nivel individual</em>.",
+   lever:"Rodéate de gente que premie cambiar de opinión, y hazlo tú en público: «antes pensaba X y he cambiado»."},
+  {k:"Político", who:"El político",
+   gain:"Movilizar a los propios con un mensaje simple. Votar <em>contra</em> el otro moviliza más que votar <em>a favor</em> de algo, y desvía la atención de la gestión.",
+   cost:"El matiz no cabe en un titular, y pactar con el adversario se castiga como traición.",
+   evid:"<b>Partidismo negativo</b> (Abramowitz y Webster, 2016): el rechazo al partido contrario predice el voto mejor que la adhesión al propio.",
+   lever:"Premia con tu voto los acuerdos y la rendición de cuentas. Exige medidas concretas y su coste."},
+  {k:"Medio", who:"El medio de comunicación",
+   gain:"Audiencia fiel de una comunidad ideológica. La indignación retiene y fideliza.",
+   cost:"El contexto es caro de producir y genera menos clics que el conflicto.",
+   evid:"Un modelo de negocio basado en la atención premia lo que activa, no lo que informa.",
+   lever:"Paga por la información que te informa y lee de forma habitual algún medio de la otra orilla."},
+  {k:"Plataforma", who:"La red social",
+   gain:"Interacción, que se convierte en ingresos publicitarios. Los algoritmos optimizan la interacción, y la indignación genera mucha.",
+   cost:"Un contenido sereno se difunde menos, así que el algoritmo lo muestra menos.",
+   evid:"Cada palabra con carga moral y emocional aumenta un ~20 % los retuits (Brady et al., 2017). Cada término sobre el grupo rival aumenta un ~67 % la probabilidad de que se comparta (Rathje et al., 2021).",
+   lever:"No compartas lo que te indigna sin verificarlo. Cada clic es un voto para el algoritmo."},
+  {k:"Organización", who:"La organización o el movimiento",
+   gain:"Cohesión interna, militancia y donaciones. Un enemigo visible las mantiene.",
+   cost:"Resolver el problema la deja sin razón de ser, y pactar parece una rendición.",
+   evid:"<b>Principio de Shirky:</b> las instituciones tienden a preservar el problema del que son la solución.",
+   lever:"Juzga a las organizaciones por los resultados que consiguen, no por la intensidad de su discurso."}
+];
 const HABITS = [
   {t:"Desconfía de tu propia reacción", d:"Si alguien señala un enemigo y sientes indignación o superioridad moral, para un momento. Es la señal de que el mecanismo está funcionando.", q:"¿Me está informando o me está activando?"},
   {t:"Pregunta por el programa en positivo", d:"Si un movimiento solo se define por aquello contra lo que lucha, estás ante una cadena de equivalencias.", q:"Si mañana desapareciera su enemigo, ¿qué propondría?"},
@@ -614,6 +685,7 @@ const HABITS = [
   {t:"Aplica el mismo análisis a tu bando", d:"Es lo que enseña el apartado «El espejo». Si solo detectas el mecanismo en los demás, no lo has entendido.", q:"¿Aceptaría este argumento si lo usara el bando contrario?"},
   {t:"Haz el test de Turing ideológico", d:"Expón la postura contraria hasta que uno de sus defensores la firmara como propia.", q:"¿Puedo defender su postura mejor de lo que la defienden ellos?", src:"Bryan Caplan"},
   {t:"Separa el agravio del culpable", d:"El problema puede ser real y la atribución de culpa falsa, o al revés. Son dos preguntas distintas.", q:"¿Es real el problema? ¿Y es correcta la causa que se señala?"},
+  {t:"Cambia tus propios incentivos", d:"Tu atención, tus clics, tus votos y tus donaciones son las recompensas que alimentan el sistema. Rodéate de gente que valore cambiar de opinión.", q:"¿Estoy premiando con mi clic, mi voto o mi dinero lo que me indigna o lo que me informa?", src:"Teoría de la elección pública"},
   {t:"Mantén tu identidad pequeña", d:"Cuantas menos causas formen parte de quién eres, mejor piensas sobre ellas, porque una crítica deja de sentirse como un ataque personal.", q:"¿Defiendo esta idea porque es cierta o porque es mía?", src:"Paul Graham, «Keep Your Identity Small» (2009)"}
 ];
 
@@ -874,6 +946,24 @@ function renderAn(){
 $("#anCompare").onclick=()=>{anShown=true; renderAn();};
 $("#anReset").onclick=()=>{anSel.clear(); anShown=false; renderAn();};
 renderAn();
+
+const incTabs = $("#incTabs");
+ACTORS.forEach((a,i)=>{
+  const b = h("button",{role:"tab","aria-selected":i===0},a.k);
+  b.onclick=()=>showActor(i);
+  incTabs.appendChild(b);
+});
+function showActor(i){
+  const a = ACTORS[i];
+  incTabs.querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-selected",j===i));
+  $("#incWho").textContent = a.who;
+  $("#incGrid").innerHTML = `
+    <div class="inc-cell gain"><small>Lo que gana con el antagonismo</small>${a.gain}</div>
+    <div class="inc-cell cost"><small>Lo que le cuesta la complejidad</small>${a.cost}</div>
+    <div class="inc-cell evid"><small>Evidencia</small>${a.evid}</div>
+    <div class="inc-cell lever"><small>Cómo cambiar el incentivo</small>${a.lever}</div>`;
+}
+showActor(0);
 
 $("#habits").innerHTML = HABITS.map((x,i)=>`<div class="card habit"><h3>${i+1}. ${x.t}</h3><p>${x.d}</p><div class="ask">${x.q}</div>${x.src?`<div class="src">${x.src}</div>`:""}</div>`).join("");
 </script>
