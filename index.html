@@ -202,11 +202,33 @@ details .body{padding:0 16px 14px;font-size:.95rem}
 .opts button:disabled{cursor:default}
 .feedback{padding:12px 14px;border-radius:10px;background:var(--surface-2);font-size:.95rem;margin-bottom:12px}
 
-/* reading */
-.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
-.book h3{font-size:1.02rem;margin-bottom:.2em}
-.book .who{font-size:.85rem;color:var(--muted);margin-bottom:.6em}
-.book p{font-size:.9rem;margin:0}
+/* protegerte */
+.traps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:20px 0 8px}
+.trap{border-top:4px solid var(--warn)}
+.trap .n{font-family:Fraunces,serif;font-size:1.8rem;color:var(--warn);line-height:1}
+.trap h3{font-size:1.05rem;margin:6px 0}
+.trap p{font-size:.92rem;margin:0}
+.kahan{margin:16px 0 0;border-left:4px solid var(--blue);background:var(--blue-soft);padding:14px 16px;border-radius:0 10px 10px 0;font-size:.95rem}
+.sub{font-size:1.3rem;margin:36px 0 6px}
+.an-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.msg{font-family:Fraunces,serif;font-size:1.15rem;line-height:1.45;padding:18px;border-radius:12px;background:var(--surface-2);margin:0 0 12px;min-height:110px}
+.msg small{display:block;font-family:Inter,sans-serif;font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+.checks{display:flex;flex-direction:column;gap:6px}
+.check{display:flex;align-items:center;gap:10px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:.92rem}
+.check .box{width:18px;height:18px;border-radius:5px;border:2px solid var(--line);flex:none;display:grid;place-items:center;font-size:12px;color:#fff}
+.check[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.check[aria-pressed="true"] .box{background:var(--accent);border-color:var(--accent)}
+.check .res{margin-left:auto;font-size:.75rem;font-weight:700;white-space:nowrap}
+.check.hit .res{color:var(--ok)} .check.miss .res{color:var(--warn)} .check.extra .res{color:var(--warn)}
+.an-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.habits{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:14px}
+.habit h3{font-size:1.02rem;margin-bottom:.3em}
+.habit p{font-size:.9rem;margin:0 0 .6em}
+.habit .ask{font-size:.9rem;background:var(--ok-soft);color:var(--text);padding:8px 10px;border-radius:8px;border-left:3px solid var(--ok)}
+.habit .src{font-size:.78rem;color:var(--muted);margin-top:8px}
+.final{margin-top:32px;text-align:center;padding:32px 20px}
+.final .q{font-family:Fraunces,serif;font-size:clamp(1.25rem,3vw,1.6rem);max-width:720px;margin:8px auto 10px}
+@media (max-width:820px){.an-grid{grid-template-columns:1fr}}
 footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 
 @media (max-width:820px){
@@ -239,7 +261,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
     <a href="#espejo">El espejo</a>
     <a href="#porque">¿Por qué?</a>
     <a href="#quiz">Ponte a prueba</a>
-    <a href="#lecturas">Lecturas</a>
+    <a href="#protegerte">Protégete</a>
   </div>
 </nav>
 
@@ -413,12 +435,46 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
   </div>
 </section>
 
-<!-- ============ LECTURAS ============ -->
-<section id="lecturas">
+<!-- ============ PROTEGERTE ============ -->
+<section id="protegerte">
   <div class="wrap">
-    <div class="eyebrow">7 · Para profundizar</div>
-    <h2>Lecturas comentadas</h2>
-    <div class="books" id="books"></div>
+    <div class="eyebrow">7 · Cómo protegerte</div>
+    <h2>Pensar sin caer en el esquema</h2>
+    <p class="lead">La respuesta intuitiva sería oponer el pensamiento crítico y racional a la manipulación antagonista. Va bien encaminada, pero tiene tres trampas que conviene conocer antes de nada.</p>
+
+    <div class="traps">
+      <div class="card trap"><div class="n">1</div><h3>Crear otro binomio</h3><p>"Racionales frente a manipulados" vuelve a dividir el mundo en dos frentes, con nosotros en el lado bueno. Quien se cree inmune a la manipulación suele estar más expuesto a ella.</p></div>
+      <div class="card trap"><div class="n">2</div><h3>Ver manipulación en todo antagonismo</h3><p>Los agravios pueden ser reales, y organizarse contra alguien a veces es legítimo: el sufragio femenino o los derechos civiles se lograron así. El problema es convertir al adversario en un mal moral y hacer depender la identidad de él.</p></div>
+      <div class="card trap"><div class="n">3</div><h3>Creer que toda simplificación manipula</h3><p>Todo pensamiento simplifica: un mapa no es el territorio, pero sin mapa no te mueves. Una simplificación honesta reconoce sus límites y se puede revisar. Una manipuladora busca una sola causa, señala un culpable y no admite matices.</p></div>
+    </div>
+    <div class="kahan"><strong>Un dato incómodo.</strong> Los estudios de Dan Kahan sobre la <em>cognición protectora de la identidad</em> muestran que, en temas cargados de identidad, quienes tienen más formación y más capacidad de razonar a menudo están <strong>más</strong> polarizados, no menos: usan esa capacidad para defender a su grupo. La defensa depende menos de ser listo y más de tener ciertos hábitos y una identidad menos rígida. Además, los hechos no resuelven por sí solos los conflictos de valores.</div>
+
+    <h3 class="sub">Practica: analiza un mensaje</h3>
+    <p class="muted">Elige un mensaje (todos son inventados) y marca las señales que detectes. Después compara tu análisis con el propuesto.</p>
+    <div class="tabs" role="tablist" id="anTabs"></div>
+    <div class="an-grid">
+      <div>
+        <div class="msg" id="anMsg"></div>
+        <div class="verdict" id="anResult">Marca las señales que veas y pulsa «Comparar».</div>
+      </div>
+      <div>
+        <div class="checks" id="anChecks"></div>
+        <div class="an-actions">
+          <button class="btn" id="anCompare">Comparar con el análisis</button>
+          <button class="btn" id="anReset">Reiniciar</button>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub">Siete hábitos de defensa</h3>
+    <p class="muted">Cada uno sale de lo que has visto en los apartados anteriores e incluye una pregunta para hacerte.</p>
+    <div class="habits" id="habits"></div>
+
+    <div class="card final">
+      <div class="eyebrow">Para terminar</div>
+      <p class="q">¿Con qué grupo o causa te identificas lo bastante como para que una crítica hacia él te duela personalmente?</p>
+      <p class="muted" style="max-width:620px;margin:0 auto">Ahí es donde estos hábitos cuestan más, y donde más falta hacen.</p>
+    </div>
   </div>
 </section>
 
@@ -524,14 +580,41 @@ const QUIZ = [
   {q:"¿Es el esquema «nosotros frente a ellos» exclusivo de la izquierda?", o:["Sí, nace con Marx","No: Schmitt lo formuló desde la derecha y el populismo de derechas lo usa igual"], a:1, e:"Es una estructura general de lo político. Lo propio del marxismo es convertirlo en el motor de la historia."}
 ];
 
-const BOOKS = [
-  {t:"Manifiesto Comunista", w:"Marx y Engels · 1848", d:"Breve. Es el punto de partida del binomio burguesía/proletariado."},
-  {t:"Antología de los Cuadernos de la cárcel", w:"Antonio Gramsci · 1929–35", d:"Para el concepto de hegemonía. Mejor en antología, porque el original es fragmentario."},
-  {t:"El hombre unidimensional", w:"Herbert Marcuse · 1964", d:"Por qué la prosperidad desactivó al obrero y quién lo sustituye."},
-  {t:"La razón populista", w:"Ernesto Laclau · 2005", d:"Más accesible que la obra de 1985. Explica la cadena de equivalencias y el significante vacío."},
-  {t:"En torno a lo político", w:"Chantal Mouffe · 2005", d:"Breve. La propuesta del «agonismo»: del enemigo al adversario."},
-  {t:"El concepto de lo político", w:"Carl Schmitt · 1932", d:"El origen del esquema amigo/enemigo, desde la derecha."},
-  {t:"La trampa de la diversidad", w:"Daniel Bernabé · 2018", d:"La crítica a la política de identidades desde la izquierda de clase."}
+const SIGNALS = [
+  {id:"s1", t:"Divide en un «nosotros» frente a un «ellos»"},
+  {id:"s2", t:"El «ellos» es vago o abstracto (casta, élites, sistema)"},
+  {id:"s3", t:"Usa un significante vacío (la gente, el pueblo, el país)"},
+  {id:"s4", t:"Atribuye mala intención o presenta al otro como un mal moral"},
+  {id:"s5", t:"No propone ninguna medida concreta y comprobable"},
+  {id:"s6", t:"Atribuye un problema complejo a una sola causa"},
+  {id:"s7", t:"Busca indignación más que comprensión"}
+];
+const MESSAGES = [
+  {label:"Mensaje A", tag:"Estilo populista de izquierda",
+   text:"«Mientras la casta se reparte los sillones, la gente no llega a fin de mes. O ellos o nosotros.»",
+   flags:["s1","s2","s3","s4","s5","s6","s7"],
+   note:"Tiene todas las piezas del esquema de Laclau: frontera («o ellos o nosotros»), enemigo abstracto («la casta»), significante vacío («la gente») y ninguna propuesta. Puede haber un agravio real detrás (no llegar a fin de mes), pero su causa se atribuye solo a la mala fe del otro."},
+  {label:"Mensaje B", tag:"Estilo populista de derecha",
+   text:"«Las élites globalistas quieren borrar nuestra identidad. Es hora de que el pueblo recupere su país.»",
+   flags:["s1","s2","s3","s4","s5","s6","s7"],
+   note:"La misma arquitectura con otro contenido: «las élites globalistas» como enemigo difuso, «el pueblo» y «su país» como significantes vacíos, y una intención malévola («quieren borrar») sin pruebas ni medidas."},
+  {label:"Mensaje C", tag:"Propuesta programática",
+   text:"«El alquiler ha subido un 40 % en cinco años en nuestra ciudad. Proponemos 5.000 viviendas públicas en alquiler y agilizar las licencias, con un coste estimado de 600 millones.»",
+   flags:[],
+   note:"No hay ningún «ellos». Da un dato que se puede comprobar, una medida concreta y su coste. Puedes estar en desacuerdo, pero el debate gira en torno a si la medida funciona, no en torno a quién es el enemigo. Así es una simplificación honesta."},
+  {label:"Mensaje D", tag:"Moralización sutil",
+   text:"«Quienes se oponen a esta ley están en el lado equivocado de la historia.»",
+   flags:["s1","s4","s7"],
+   note:"No hay enemigo abstracto ni significante vacío, pero convierte un desacuerdo legislativo en una cuestión moral: quien discrepa no se equivoca, es malo. Aparece en todos los bandos y es más difícil de detectar porque suena razonable."}
+];
+const HABITS = [
+  {t:"Desconfía de tu propia reacción", d:"Si alguien señala un enemigo y sientes indignación o superioridad moral, para un momento. Es la señal de que el mecanismo está funcionando.", q:"¿Me está informando o me está activando?"},
+  {t:"Pregunta por el programa en positivo", d:"Si un movimiento solo se define por aquello contra lo que lucha, estás ante una cadena de equivalencias.", q:"Si mañana desapareciera su enemigo, ¿qué propondría?"},
+  {t:"Llena el significante vacío", d:"Pide que se concrete. Si nunca llega una respuesta precisa, la vaguedad es deliberada.", q:"¿Quién es exactamente «la gente»? ¿Qué medida concreta proponen?"},
+  {t:"Aplica el mismo análisis a tu bando", d:"Es lo que enseña el apartado «El espejo». Si solo detectas el mecanismo en los demás, no lo has entendido.", q:"¿Aceptaría este argumento si lo usara el bando contrario?"},
+  {t:"Haz el test de Turing ideológico", d:"Expón la postura contraria hasta que uno de sus defensores la firmara como propia.", q:"¿Puedo defender su postura mejor de lo que la defienden ellos?", src:"Bryan Caplan"},
+  {t:"Separa el agravio del culpable", d:"El problema puede ser real y la atribución de culpa falsa, o al revés. Son dos preguntas distintas.", q:"¿Es real el problema? ¿Y es correcta la causa que se señala?"},
+  {t:"Mantén tu identidad pequeña", d:"Cuantas menos causas formen parte de quién eres, mejor piensas sobre ellas, porque una crítica deja de sentirse como un ataque personal.", q:"¿Defiendo esta idea porque es cierta o porque es mía?", src:"Paul Graham, «Keep Your Identity Small» (2009)"}
 ];
 
 /* ===================== UTILIDADES ===================== */
@@ -752,8 +835,47 @@ function renderQuiz(){
 }
 renderQuiz();
 
-/* ===================== LECTURAS ===================== */
-$("#books").innerHTML = BOOKS.map(b=>`<div class="card book"><h3>${b.t}</h3><div class="who">${b.w}</div><p>${b.d}</p></div>`).join("");
+/* ===================== PROTEGERTE ===================== */
+let anIdx = 0; const anSel = new Set(); let anShown = false;
+const anTabs = $("#anTabs");
+MESSAGES.forEach((m,i)=>{
+  const b = h("button",{role:"tab","aria-selected":i===0},m.label);
+  b.onclick=()=>{anIdx=i; anSel.clear(); anShown=false; renderAn();};
+  anTabs.appendChild(b);
+});
+function renderAn(){
+  const m = MESSAGES[anIdx];
+  anTabs.querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-selected",j===anIdx));
+  $("#anMsg").innerHTML = `<small>${anShown?m.tag:"¿Qué señales ves?"}</small>${m.text}`;
+  const box = $("#anChecks"); box.innerHTML="";
+  SIGNALS.forEach(sg=>{
+    const on = anSel.has(sg.id), exp = m.flags.includes(sg.id);
+    let cls="", res="";
+    if(anShown){
+      if(on && exp){cls=" hit"; res="✓ bien";}
+      else if(!on && exp){cls=" miss"; res="se te escapó";}
+      else if(on && !exp){cls=" extra"; res="no está";}
+    }
+    const b = h("button",{class:"check"+cls,"aria-pressed":on},`<span class="box">✓</span><span>${sg.t}</span><span class="res">${res}</span>`);
+    b.onclick=()=>{ on?anSel.delete(sg.id):anSel.add(sg.id); anShown=false; renderAn(); };
+    box.appendChild(b);
+  });
+  if(anShown){
+    const hits = m.flags.filter(f=>anSel.has(f)).length;
+    const extra = [...anSel].filter(f=>!m.flags.includes(f)).length;
+    const head = m.flags.length===0
+      ? (extra===0?"<b>Exacto:</b> no hay señales.":`<b>Has marcado ${extra} señal${extra>1?"es":""} que no aparece${extra>1?"n":""}.</b> Cuidado con ver el esquema en todas partes (trampa 2).`)
+      : `<b>${hits} de ${m.flags.length} señales detectadas${extra?`, y ${extra} de más`:""}.</b>`;
+    $("#anResult").innerHTML = head+" "+m.note;
+  } else {
+    $("#anResult").innerHTML = "Marca las señales que veas y pulsa «Comparar».";
+  }
+}
+$("#anCompare").onclick=()=>{anShown=true; renderAn();};
+$("#anReset").onclick=()=>{anSel.clear(); anShown=false; renderAn();};
+renderAn();
+
+$("#habits").innerHTML = HABITS.map((x,i)=>`<div class="card habit"><h3>${i+1}. ${x.t}</h3><p>${x.d}</p><div class="ask">${x.q}</div>${x.src?`<div class="src">${x.src}</div>`:""}</div>`).join("");
 </script>
 </body>
 </html>

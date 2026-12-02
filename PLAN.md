@@ -18,7 +18,7 @@ Un cuadro interactivo en HTML que resuma, de forma didáctica y visual, cómo la
 | 5 | **El espejo** | El mismo esquema en otros movimientos (populismo de derechas, nacionalismo) | Pestañas comparativas |
 | 6 | **¿Por qué siempre un contrario?** | La identidad negativa como motivación estructural, con críticas y defensas (agonismo de Mouffe) | Tarjetas desplegables |
 | 7 | **Ponte a prueba** | Repaso con preguntas de recuerdo activo | Cuestionario con corrección y explicación |
-| 8 | **Para profundizar** | Lecturas comentadas | Ninguna |
+| 8 | **Cómo protegerte** | Tres trampas de la respuesta intuitiva, el dato de Kahan, siete hábitos de defensa y una pregunta final | Analizador de mensajes: marcar señales y comparar con el análisis propuesto |
 
 ## Decisiones técnicas
 

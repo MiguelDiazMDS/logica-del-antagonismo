@@ -10,7 +10,7 @@ Cuadro interactivo y divulgativo sobre cómo la tradición marxista y posmarxist
 4. **El espejo:** el mismo esquema en el populismo de derechas y en el nacionalismo.
 5. **La motivación:** la identidad negativa, con críticas y defensas.
 6. **Ponte a prueba:** cuestionario de repaso.
-7. **Lecturas comentadas.**
+7. **Cómo protegerte:** tres trampas, un analizador de mensajes y siete hábitos de defensa.
 
 ## Ver en línea
 
