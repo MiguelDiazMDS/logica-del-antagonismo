@@ -12,7 +12,11 @@ Cuadro interactivo y divulgativo sobre cómo la tradición marxista y posmarxist
 6. **Ponte a prueba:** cuestionario de repaso.
 7. **Lecturas comentadas.**
 
-## Cómo abrirlo
+## Ver en línea
+
+https://migueldiazmds.github.io/logica-del-antagonismo/
+
+## Cómo abrirlo en local
 
 Abre `index.html` en cualquier navegador. No tiene dependencias ni necesita compilación.
 
