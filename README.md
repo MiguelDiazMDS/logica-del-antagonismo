@@ -22,6 +22,10 @@ Abre `index.html` en cualquier navegador. No tiene dependencias ni necesita comp
 
 Consulta el [plan del proyecto](PLAN.md) para ver la estructura y la hoja de ruta.
 
+## Autor
+
+[@libemister](https://x.com/libemister) en X.
+
 ## Licencia
 
 Código bajo licencia MIT. Textos bajo licencia CC BY 4.0.
