@@ -147,6 +147,29 @@ nav.top a:hover{background:var(--surface-2);color:var(--text)}
 .mirror-grid .cell.them{border-top:4px solid var(--accent)}
 .mirror-grid .cell.sig{border-top:4px solid var(--ok)}
 .mirror-grid .cell.gr{border-top:4px solid var(--warn)}
+.sv{margin-top:32px}
+.sv-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.sv h3{font-size:1.35rem}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.sign > div{border-radius:12px;padding:14px;background:var(--surface-2)}
+.sign .word{font-family:Fraunces,serif;font-size:1.15rem;margin-bottom:6px}
+.sign small{display:block;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
+.sign .full{border-top:4px solid var(--accent)}
+.sign .void{border-top:4px solid var(--ok)}
+.sv ul{padding-left:20px;margin:0 0 1em}
+.sv li{margin-bottom:6px}
+.sv-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:4px 0 12px}
+.sv-head .big{font-family:Fraunces,serif;font-size:1.5rem}
+.readings{display:flex;flex-direction:column;gap:8px}
+.reading{display:grid;grid-template-columns:150px 1fr;gap:10px;background:var(--surface-2);border-radius:10px;padding:10px 12px;font-size:.9rem;border-left:4px solid var(--ok);animation:pop .25s}
+.reading b{font-weight:600}
+.reading.partial{border-left-color:var(--warn)}
+.reading.out{border-left-color:var(--accent)}
+.reading .mark{font-size:.75rem;font-weight:700;margin-left:6px}
+.reading.in .mark{color:var(--ok)} .reading.partial .mark{color:var(--warn)} .reading.out .mark{color:var(--accent)}
+.sv-meter{margin-top:12px}
+.sv-meter .bar{height:10px;background:var(--surface-2);border-radius:99px;overflow:hidden;margin-top:6px}
+.sv-meter .bar i{display:block;height:100%;border-radius:99px;background:var(--ok);transition:width .4s}
 .quote{font-family:Fraunces,serif;font-size:1.15rem;border-left:4px solid var(--accent);padding:4px 0 4px 16px;margin:24px 0 0;color:var(--text)}
 .quote cite{display:block;font-family:Inter,sans-serif;font-size:.85rem;color:var(--muted);font-style:normal;margin-top:6px}
 
@@ -187,7 +210,7 @@ details .body{padding:0 16px 14px;font-size:.95rem}
 footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 
 @media (max-width:820px){
-  .stage,.lab,.why{grid-template-columns:1fr}
+  .stage,.lab,.why,.sv-grid{grid-template-columns:1fr}
   .mirror-grid{grid-template-columns:1fr 1fr}
   .meters{grid-template-columns:1fr}
   .tl{grid-template-columns:repeat(3,1fr);row-gap:18px}
@@ -200,6 +223,8 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
   .chain{grid-template-columns:1fr}
   .frontier{writing-mode:horizontal-tb;transform:none;border-left:0;border-top:2px dashed var(--accent);padding:6px 0 0;height:auto}
   .thesis{grid-template-columns:1fr}
+  .sign{grid-template-columns:1fr}
+  .reading{grid-template-columns:1fr;gap:2px}
 }
 </style>
 </head>
@@ -304,10 +329,41 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
   <div class="wrap">
     <div class="eyebrow">4 · El espejo</div>
     <h2>El mismo esquema, otros contenidos</h2>
-    <p class="lead">La estructura "nosotros frente a ellos" no es exclusiva de la izquierda. Cambia de movimiento y compara las cuatro piezas.</p>
+    <p class="lead">La estructura "nosotros frente a ellos" no es exclusiva de la izquierda. Cambia de movimiento y compara las cuatro piezas. Debajo se explica la más importante: el <a href="#significante-vacio">significante vacío</a>.</p>
     <div class="tabs" role="tablist" id="mirrorTabs"></div>
     <div class="mirror-grid" id="mirrorGrid" role="tabpanel"></div>
     <p class="muted" id="mirrorNote" style="margin-top:14px"></p>
+
+    <div class="sv card" id="significante-vacio">
+      <div class="eyebrow">Concepto clave</div>
+      <h3>El significante vacío</h3>
+      <div class="sv-grid">
+        <div>
+          <p>Es la pieza "Nombre común" de cada movimiento. El término viene de la lingüística de Saussure: todo signo tiene un <strong>significante</strong> (la palabra) y un <strong>significado</strong> (el concepto al que remite).</p>
+          <p>Laclau llama <strong>vacío</strong> al significante que ha perdido su significado concreto para poder representar a toda la cadena de demandas. Que esté vacío no es un defecto: <em>tiene</em> que estarlo. Si significara algo preciso, solo cabrían quienes encajan en esa definición.</p>
+          <div class="sign">
+            <div class="full"><small>Significante lleno</small><div class="word">«Proletariado»</div>Un significado preciso: quien vende su fuerza de trabajo. Cabe poca gente.</div>
+            <div class="void"><small>Significante vacío</small><div class="word">«La gente»</div>Casi sin significado propio: cada grupo pone el suyo. Cabe casi todo el mundo.</div>
+          </div>
+          <p style="margin-bottom:.4em">Para funcionar, un significante vacío tiene que ser:</p>
+          <ul>
+            <li><strong>Vago</strong>, para que cada grupo proyecte en él su propia queja.</li>
+            <li><strong>Emotivo</strong>, para que funcione como seña de identidad, no solo como etiqueta.</li>
+            <li><strong>Opositivo</strong>, porque se define por lo que no es: "la gente" son quienes no son "la casta".</li>
+          </ul>
+          <p><strong>Su fragilidad:</strong> en cuanto un grupo lo "llena" con su contenido particular, los demás se sienten fuera y la cadena se rompe. Es lo que se discutió en Podemos en Vistalegre II (2017): Errejón defendía la "transversalidad" (mantener "la gente" abierto) e Iglesias, una identidad de izquierda más definida.</p>
+        </div>
+        <div>
+          <p class="muted" style="margin-bottom:8px">Elige un significante y mira qué entiende cada grupo por él:</p>
+          <div class="tabs" role="tablist" id="svTabs"></div>
+          <div class="sv-head"><span class="big" id="svWord"></span><span class="muted" id="svSide" style="font-size:.85rem"></span></div>
+          <div class="readings" id="svReadings"></div>
+          <div class="sv-meter"><b style="font-size:.85rem">Grupos que se sienten incluidos</b> <span class="muted" style="float:right;font-size:.85rem" id="svPct"></span><div class="bar"><i id="svBar"></i></div></div>
+          <p class="verdict" id="svVerdict" style="margin-top:12px"></p>
+        </div>
+      </div>
+    </div>
+
     <blockquote class="quote">"La distinción política específica, aquella a la que pueden reconducirse todas las acciones y motivos políticos, es la distinción de <em>amigo</em> y <em>enemigo</em>."
       <cite>Carl Schmitt, jurista conservador, <em>El concepto de lo político</em> (1927/1932). Mouffe lo retomaría desde la izquierda.</cite>
     </blockquote>
@@ -463,6 +519,7 @@ const QUIZ = [
   {q:"Según Marcuse, ¿por qué la clase obrera dejó de ser revolucionaria?", o:["Porque el consumo la integró en el sistema","Porque desapareció la industria","Porque la reprimió la policía"], a:0, e:"El hombre unidimensional (1964): el bienestar material desactivó al obrero, y el cambio debía venir de los marginados."},
   {q:"En Laclau, ¿qué une demandas heterogéneas en una sola identidad?", o:["Un programa económico común","Un adversario común (la cadena de equivalencias)","Una misma clase social"], a:1, e:"Las demandas son distintas, pero se vuelven equivalentes porque todas se oponen al mismo responsable."},
   {q:"«Somos el 99 %» es un ejemplo de…", o:["Significante vacío","Plusvalía","Falsa conciencia"], a:0, e:"Es un nombre deliberadamente vago en el que cada grupo proyecta su propia queja."},
+  {q:"¿Qué ocurre si un grupo «llena» el significante vacío con su contenido particular?", o:["La cadena se refuerza","Los demás grupos se sienten fuera y la cadena se rompe","No cambia nada"], a:1, e:"El significante une porque cada grupo proyecta en él lo suyo. Si se precisa, deja fuera a quien no encaja (el debate de la transversalidad en Podemos, 2017)."},
   {q:"Al añadir más ejes a la cadena, el enemigo tiende a volverse…", o:["Más concreto","Más abstracto","Irrelevante"], a:1, e:"Para que quepan todos, el adversario sube de nivel: del patrón a «la casta» y de ahí a «el sistema»."},
   {q:"¿Es el esquema «nosotros frente a ellos» exclusivo de la izquierda?", o:["Sí, nace con Marx","No: Schmitt lo formuló desde la derecha y el populismo de derechas lo usa igual"], a:1, e:"Es una estructura general de lo político. Lo propio del marxismo es convertirlo en el motor de la historia."}
 ];
@@ -613,11 +670,64 @@ function showMirror(i){
   $("#mirrorGrid").innerHTML = `
     <div class="cell us"><small>Nosotros</small>${m.us}</div>
     <div class="cell them"><small>Ellos</small>${m.them}</div>
-    <div class="cell sig"><small>Nombre común</small>${m.sig}</div>
+    <div class="cell sig"><small>Nombre común (significante)</small>${m.sig}</div>
     <div class="cell gr"><small>Agravio</small>${m.gr}</div>`;
   $("#mirrorNote").textContent = m.note;
 }
 showMirror(0);
+
+/* ===================== SIGNIFICANTE VACÍO ===================== */
+// inc: 1 = se siente incluido, 0.5 = dudoso, 0 = excluido
+const SIGNIFIERS = [
+  {word:"La gente", side:"Podemos (2014)", readings:[
+    ["Inquilina","Los que no podemos pagar el alquiler",1],
+    ["Pensionista","Los que cotizamos toda la vida",1],
+    ["Joven precario","Los que encadenamos contratos basura",1],
+    ["Indignado","Los que no somos políticos corruptos",1],
+    ["Ecologista","Los que pagaremos la crisis climática",1]]},
+  {word:"El 99 %", side:"Occupy Wall Street (2011)", readings:[
+    ["Estudiante endeudado","Los que debemos la matrícula",1],
+    ["Desahuciado","Los que perdimos la casa en 2008",1],
+    ["Pequeño empresario","Los que no recibimos ningún rescate",1],
+    ["Sindicalista","Los que vivimos de un salario",1],
+    ["Activista","Los que sufrimos el poder de Wall Street",1]]},
+  {word:"Recuperar el control", side:"Brexit (2016)", readings:[
+    ["Pescador","Nuestras aguas y nuestra pesca",1],
+    ["Preocupado por la inmigración","Nuestras fronteras",1],
+    ["Euroescéptico","Nuestras leyes y nuestro Parlamento",1],
+    ["Obrero desindustrializado","Lo que nos quitó la globalización",1],
+    ["Usuario de la sanidad","El dinero de Bruselas, para nuestro sistema de salud",1]]},
+  {word:"Proletariado", side:"Marxismo clásico · significante lleno", readings:[
+    ["Obrero industrial","Soy yo: vendo mi fuerza de trabajo",1],
+    ["Pensionista","Ya no trabajo… ¿sigo contando?",0.5],
+    ["Pequeño empresario","No: soy propietario",0],
+    ["Ecologista","Mi causa no es salarial",0],
+    ["Campesino","Marx nos comparó con «un saco de patatas»",0]]}
+];
+const svTabs = $("#svTabs");
+SIGNIFIERS.forEach((s,i)=>{
+  const b = h("button",{role:"tab","aria-selected":i===0},s.word);
+  b.onclick=()=>showSignifier(i);
+  svTabs.appendChild(b);
+});
+function showSignifier(i){
+  const s = SIGNIFIERS[i];
+  svTabs.querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-selected",j===i));
+  $("#svWord").textContent = `«${s.word}»`;
+  $("#svSide").textContent = s.side;
+  const cls = v => v===1?"in":v===0.5?"partial":"out";
+  const lbl = v => v===1?"dentro":v===0.5?"dudoso":"fuera";
+  $("#svReadings").innerHTML = s.readings.map(([g,r,v])=>
+    `<div class="reading ${cls(v)}"><b>${g}<span class="mark">${lbl(v)}</span></b><span>«${r}»</span></div>`).join("");
+  const pct = Math.round(s.readings.reduce((a,r)=>a+r[2],0)/s.readings.length*100);
+  $("#svPct").textContent = pct+"%";
+  $("#svBar").style.width = pct+"%";
+  $("#svBar").style.background = pct===100?"var(--ok)":"var(--accent)";
+  $("#svVerdict").innerHTML = pct===100
+    ? "<b>Significante vacío:</b> cada grupo entiende algo distinto, y por eso todos caben. La unidad depende de no precisar."
+    : "<b>Significante lleno:</b> su significado es preciso, así que deja fuera a quien no encaja. Por eso la izquierda posmarxista lo cambió por nombres más vagos.";
+}
+showSignifier(0);
 
 /* ===================== QUIZ ===================== */
 let qi=0, results=[];
